@@ -1,0 +1,10 @@
+*.exe
+*.dll
+*.o
+*.elf
+
+build/
+out/
+
+.vs/
+.vscode/
